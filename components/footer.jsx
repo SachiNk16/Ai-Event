@@ -9,13 +9,13 @@ const Footer = () => {
       </div>
 
       {/* <div className="flex gap-4 items-center">
-        {/* <a
+        <a
           href="https://www.youtube.com/roadsidecoder"
           className="text-gray-400"
         >
           <Youtube />
-        </a> */}
-        {/* <a
+        </a>
+        <a
           href="https://www.instagram.com/roadsidecoder"
           className="text-gray-400"
         >
@@ -23,8 +23,8 @@ const Footer = () => {
         </a>
         <a href="https://x.com/Piyush_eon" className="text-gray-400">
           <Twitter className="w-5 h-5" />
-        </a> */}
-      {/* </div> */} 
+        </a>
+      </div> */}
     </footer>
   );
 };
